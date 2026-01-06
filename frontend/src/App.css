@@ -1,0 +1,51 @@
+/**
+ * App Component Styles
+ * Additional styles specific to the main App component
+ */
+
+/* Dismiss Button for Alerts */
+.dismiss-btn {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    opacity: 0.7;
+    margin-left: auto;
+    padding: 0 5px;
+    line-height: 1;
+    transition: opacity 0.2s ease;
+}
+
+.dismiss-btn:hover {
+    opacity: 1;
+}
+
+.error-message .dismiss-btn {
+    color: #DC2626;
+}
+
+.success-message .dismiss-btn {
+    color: #059669;
+}
+
+/* Footer Styles */
+.app-footer {
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 40px;
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 0.9rem;
+}
+
+.app-footer p {
+    margin: 0;
+}
+
+/* Responsive Footer */
+@media (max-width: 600px) {
+    .app-footer {
+        padding: 20px 15px;
+        margin-top: 25px;
+        font-size: 0.85rem;
+    }
+}
