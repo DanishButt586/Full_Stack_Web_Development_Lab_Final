@@ -255,3 +255,4 @@ This project is created for educational purposes as part of a Full Stack Lab Fin
 ---
 
 **Happy Tracking! 💪🏃‍♂️🏋️**
+
